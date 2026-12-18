@@ -14,6 +14,8 @@ I write the backend with .NET and the frontend with React and React Native.
 
 > 🇹🇷 Merhaba! İstanbul'da full-stack geliştiriciyim. Web, mobil ve TV uygulamaları geliştiriyorum.
 
+<img src="assets/divider.svg" width="100%" alt="">
+
 <!-- SECTION:experience -->
 ## Experience
 
@@ -27,6 +29,8 @@ I write the backend with .NET and the frontend with React and React Native.
 **B.Sc. in Computer Engineering** (English), Istanbul Aydın University · 2019 – 2023
 <!-- /SECTION:experience -->
 
+<img src="assets/divider.svg" width="100%" alt="">
+
 <!-- SECTION:stack -->
 ## Tech stack
 
@@ -38,6 +42,8 @@ I write the backend with .NET and the frontend with React and React Native.
 
 I also use React Native, Expo, ASP.NET Core, EF Core, Blazor WebAssembly, SignalR and SQL Server.
 <!-- /SECTION:stack -->
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 <!-- SECTION:projects -->
 ## Projects
@@ -123,3 +129,5 @@ The owner of the project is <a href="https://github.com/ayarenk">ayarenk</a>.<br
 </tr>
 </table>
 <!-- /SECTION:projects -->
+
+<img src="assets/footer.svg" width="100%" alt="">

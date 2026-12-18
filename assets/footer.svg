@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="Decorative wave">
+  <defs>
+    <linearGradient id="w1" gradientUnits="userSpaceOnUse" x1="0" x2="600" spreadMethod="reflect"><stop offset="0" stop-color="#ff2e7e"/><stop offset=".5" stop-color="#7a5cff"/><stop offset="1" stop-color="#19d3ff"/></linearGradient>
+    <linearGradient id="w2" gradientUnits="userSpaceOnUse" x1="0" x2="600" spreadMethod="reflect"><stop offset="0" stop-color="#19d3ff"/><stop offset=".5" stop-color="#ff2e7e"/><stop offset="1" stop-color="#7a5cff"/></linearGradient>
+    <style>
+      .a { animation: slide 14s linear infinite; }
+      .b { animation: slide 22s linear infinite reverse; }
+      @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
+      @media (prefers-reduced-motion: reduce) { .a, .b { animation: none; } }
+    </style>
+  </defs>
+  <path class="b" d="M0,80.0 L40,78.2 L80,73.6 L120,67.1 L160,59.6 L200,52.5 L240,47.1 L280,44.3 L320,44.5 L360,47.8 L400,53.5 L440,60.6 L480,68.1 L520,74.4 L560,78.7 L600,80.0 L640,78.2 L680,73.6 L720,67.1 L760,59.6 L800,52.5 L840,47.1 L880,44.3 L920,44.5 L960,47.8 L1000,53.5 L1040,60.6 L1080,68.1 L1120,74.4 L1160,78.7 L1200,80.0 L1240,78.2 L1280,73.6 L1320,67.1 L1360,59.6 L1400,52.5 L1440,47.1 L1480,44.3 L1520,44.5 L1560,47.8 L1600,53.5 L1640,60.6 L1680,68.1 L1720,74.4 L1760,78.7 L1800,80.0 L1840,78.2 L1880,73.6 L1920,67.1 L1960,59.6 L2000,52.5 L2040,47.1 L2080,44.3 L2120,44.5 L2160,47.8 L2200,53.5 L2240,60.6 L2280,68.1 L2320,74.4 L2360,78.7 L2400,80.0 L2400,140 L0,140 Z" fill="url(#w2)" opacity=".35"/>
+  <path class="a" d="M0,80.0 L40,85.7 L80,90.4 L120,93.3 L160,93.9 L200,92.1 L240,88.2 L280,82.9 L320,77.1 L360,71.8 L400,67.9 L440,66.1 L480,66.7 L520,69.6 L560,74.3 L600,80.0 L640,85.7 L680,90.4 L720,93.3 L760,93.9 L800,92.1 L840,88.2 L880,82.9 L920,77.1 L960,71.8 L1000,67.9 L1040,66.1 L1080,66.7 L1120,69.6 L1160,74.3 L1200,80.0 L1240,85.7 L1280,90.4 L1320,93.3 L1360,93.9 L1400,92.1 L1440,88.2 L1480,82.9 L1520,77.1 L1560,71.8 L1600,67.9 L1640,66.1 L1680,66.7 L1720,69.6 L1760,74.3 L1800,80.0 L1840,85.7 L1880,90.4 L1920,93.3 L1960,93.9 L2000,92.1 L2040,88.2 L2080,82.9 L2120,77.1 L2160,71.8 L2200,67.9 L2240,66.1 L2280,66.7 L2320,69.6 L2360,74.3 L2400,80.0 L2400,140 L0,140 Z" fill="url(#w1)" opacity=".75"/>
+</svg>
