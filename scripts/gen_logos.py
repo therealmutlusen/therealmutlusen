@@ -54,8 +54,8 @@ tile("tbh-viewer", "TBH Viewer logo", svg_uri("tbh.svg"), "#0f1218", 0)
 </svg>
 """, encoding="utf-8")
 
-# Animated "Gizli" (private) lock badge
-(out / "gizli.svg").write_text(f"""<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112" role="img" aria-label="Gizli (private project)">
+# Animated "Private" lock badge
+(out / "private.svg").write_text(f"""<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112" role="img" aria-label="Private project">
   <defs>
     {EDGE}
     <clipPath id="c"><rect width="112" height="112" rx="26"/></clipPath>
@@ -74,8 +74,13 @@ tile("tbh-viewer", "TBH Viewer logo", svg_uri("tbh.svg"), "#0f1218", 0)
       @keyframes lock {{ 0%, 70%, 100% {{ transform: translateY(0); }} 80% {{ transform: translateY(-4px); }} 88% {{ transform: translateY(0); }} }}
       .glow {{ animation: glow 2.8s ease-in-out infinite; }}
       @keyframes glow {{ 0%, 100% {{ opacity: .55; }} 50% {{ opacity: 1; }} }}
+      .shine {{ animation: shine 2.8s ease-in-out infinite; }}
+      @keyframes shine {{ 0%, 35% {{ transform: translateX(-60px); }} 75%, 100% {{ transform: translateX(80px); }} }}
+      .word {{ animation: word 2.8s ease-in-out infinite; }}
+      @keyframes word {{ 0%, 100% {{ opacity: .8; }} 50% {{ opacity: 1; }} }}
       @media (prefers-reduced-motion: reduce) {{
-        .scan, .ring {{ display: none; }}
+        .scan, .ring, .shine {{ display: none; }}
+        .word {{ animation: none; }}
         .shackle, .glow {{ animation: none; }}
       }}
     </style>
@@ -90,13 +95,15 @@ tile("tbh-viewer", "TBH Viewer logo", svg_uri("tbh.svg"), "#0f1218", 0)
   <path class="shackle" d="M45 46 v-8 a11 11 0 0 1 22 0 v8" fill="none" stroke="#eef7fb" stroke-width="5" stroke-linecap="round"/>
   <rect class="glow" x="39" y="44" width="34" height="26" rx="7" fill="url(#edge)"/>
   <circle cx="56" cy="55" r="3.5" fill="#08131b"/><rect x="54.5" y="56" width="3" height="7" rx="1.5" fill="#08131b"/>
-  <text x="56" y="92" text-anchor="middle" font-family="{FONT}" font-size="15" font-weight="700" letter-spacing="1" fill="#eef7fb">Gizli</text>
+  <clipPath id="wordclip"><text x="56" y="92" text-anchor="middle" font-family="{FONT}" font-size="14" font-weight="800" letter-spacing="1">Private</text></clipPath>
+  <text class="word" x="56" y="92" text-anchor="middle" font-family="{FONT}" font-size="14" font-weight="800" letter-spacing="1" fill="url(#edge)">Private</text>
+  <g clip-path="url(#wordclip)"><g transform="translate(56 0) skewX(-20) translate(-56 0)"><rect class="shine" x="36" y="76" width="22" height="22" fill="#ffffff" opacity=".9"/></g></g>
 </svg>
 """, encoding="utf-8")
 # Tall canvas: the tile sits at the top, the rest is transparent. In the README the
 # image floats left at 56x112, so up to four text lines stay beside the logo.
 for f in out.glob("*.svg"):
-    if f.name == "gizli.svg":  # private rows have two lines, so this badge stays square
+    if f.name == "private.svg":  # private rows have two lines, so this badge stays square
         continue
     t = f.read_text(encoding="utf-8")
     f.write_text(t.replace('width="112" height="112" viewBox="0 0 112 112"', 'width="112" height="224" viewBox="0 0 112 224"', 1), encoding="utf-8")
