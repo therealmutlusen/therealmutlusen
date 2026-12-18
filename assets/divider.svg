@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="12" viewBox="0 0 1200 12" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff2e7e" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#ff2e7e" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#7a5cff" stop-opacity=".55"/>
+      <stop offset=".8" stop-color="#19d3ff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#19d3ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="p">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset=".35" stop-color="#ff2e7e" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ff2e7e" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .pulse { animation: run 4.5s cubic-bezier(.65,0,.35,1) infinite; }
+      @keyframes run { from { transform: translateX(-80px); } to { transform: translateX(1280px); } }
+      @media (prefers-reduced-motion: reduce) { .pulse { display: none; } }
+    </style>
+  </defs>
+  <rect y="5" width="1200" height="2" rx="1" fill="url(#g)"/>
+  <ellipse class="pulse" cx="0" cy="6" rx="60" ry="6" fill="url(#p)"/>
+</svg>
