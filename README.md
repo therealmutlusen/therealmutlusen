@@ -68,10 +68,10 @@ The app shows your habits and helps you wait longer.<br>
 <a href="https://therealmutlusen.github.io/smokeinsight-site/">Support and privacy</a>
 </td>
 <td valign="top">
-<b>MythoScan</b><br>
+<b>MythoScan</b> · <i>live</i><br>
 A document scanner for your phone.
 You photograph pages, edit them and save them as a PDF.<br>
-<a href="https://therealmutlusen.github.io/mythoscan-legal/">Privacy policy</a>
+<a href="https://apps.apple.com/tr/app/mythoscan/id6796724966">App Store</a> · <a href="https://therealmutlusen.github.io/mythoscan-legal/">Privacy policy</a>
 </td>
 </tr>
 <tr>
@@ -113,9 +113,12 @@ A central screen that shows data from many patient monitors.
 A demo panel for a hospital bed with sensors.
 </td>
 <td valign="top">
-<b>🔒 Private · Personal library app</b><br>
-An app for your books and virtual shelves.
-I only helped on this project. The owner is <a href="https://github.com/ayarenk">ayarenk</a>.
+<b>myLib</b> · <i>live</i><br>
+A personal library app.
+You put your books on virtual shelves and find new books.
+I built the backend API, the secure sign-in, the book search and the CI/CD pipeline.
+The owner of the project is <a href="https://github.com/ayarenk">ayarenk</a>.<br>
+<a href="https://play.google.com/store/apps/details?id=com.mylib5560.mylib">Google Play</a> · <a href="https://apps.apple.com/tr/app/mylib-library-tracker/id6824087109">App Store</a>
 </td>
 </tr>
 </table>
