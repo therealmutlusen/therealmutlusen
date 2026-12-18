@@ -76,7 +76,8 @@ The app shows your habits and helps you wait longer.<br>
 <td valign="top">
 <b>MythoScan</b> · <i>live</i><br>
 A document scanner for your phone.
-You photograph pages, edit them and save them as a PDF.<br>
+You photograph pages, edit them and save them as a PDF.
+I removed it from Google Play for some reasons. It is still on the App Store.<br>
 <a href="https://apps.apple.com/tr/app/mythoscan/id6796724966">App Store</a> · <a href="https://therealmutlusen.github.io/mythoscan-legal/">Privacy policy</a>
 </td>
 </tr>
