@@ -131,3 +131,5 @@ The owner of the project is <a href="https://github.com/ayarenk">ayarenk</a>.<br
 <!-- /SECTION:projects -->
 
 <img src="assets/footer.svg" width="100%" alt="">
+
+<!-- Edit the SVGs by changing scripts/gen_header.py or scripts/gen_deco.py, then run: python3 scripts/gen_header.py assets && python3 scripts/gen_deco.py assets -->
