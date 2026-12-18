@@ -51,27 +51,25 @@ I also use React Native, Expo, ASP.NET Core, EF Core, Blazor WebAssembly, Signal
 Most of my repositories are private. For private projects, this list shows only a general summary.
 
 <p>
-<img src="assets/logos/uniss.svg" width="56" height="56" align="left" alt="UniSS logo">
+<img src="assets/logos/uniss.svg" width="56" height="112" align="left" alt="UniSS logo">
 <b>UniSS</b> · <i>live</i><br>
-A browser extension for screenshots.<br>
-You capture a page or an area, mark it and download it.<br>
+A browser extension for screenshots. You capture a page or an area, mark it and download it.<br>
 Your screenshots stay in your browser.<br>
 <a href="https://chromewebstore.google.com/detail/uniss/fdgaihefghcccapchpkfamphcgopoebn">Chrome</a> · <a href="https://addons.mozilla.org/firefox/addon/uniss/">Firefox</a>
 </p>
 <br clear="left">
 
 <p>
-<img src="assets/logos/mylib.svg" width="56" height="56" align="left" alt="myLib logo">
+<img src="assets/logos/mylib.svg" width="56" height="112" align="left" alt="myLib logo">
 <b>myLib</b> · <i>live</i><br>
-A personal library app. You put your books on virtual shelves and find new books.<br>
+A personal library app for your books and virtual shelves. The owner of the project is <a href="https://github.com/ayarenk">ayarenk</a>.<br>
 I built the backend API, the secure sign-in, the book search and the CI/CD pipeline.<br>
-The owner of the project is <a href="https://github.com/ayarenk">ayarenk</a>.<br>
 <a href="https://play.google.com/store/apps/details?id=com.mylib5560.mylib">Google Play</a> · <a href="https://apps.apple.com/tr/app/mylib-library-tracker/id6824087109">App Store</a>
 </p>
 <br clear="left">
 
 <p>
-<img src="assets/logos/yonetim-kampus.svg" width="56" height="56" align="left" alt="Yönetim Kampüs logo">
+<img src="assets/logos/yonetim-kampus.svg" width="56" height="112" align="left" alt="Yönetim Kampüs logo">
 <b>Yönetim Kampüs</b> · <i>live</i><br>
 A web platform with a course catalog, learning tools and a shopping cart.<br>
 <a href="https://yonetimkampus.com">yonetimkampus.com</a>
@@ -79,7 +77,7 @@ A web platform with a course catalog, learning tools and a shopping cart.<br>
 <br clear="left">
 
 <p>
-<img src="assets/logos/mythoscan.svg" width="56" height="56" align="left" alt="MythoScan logo">
+<img src="assets/logos/mythoscan.svg" width="56" height="112" align="left" alt="MythoScan logo">
 <b>MythoScan</b> · <i>live</i><br>
 A document scanner for your phone. You photograph pages, edit them and save them as a PDF.<br>
 I removed it from Google Play for some reasons. It is still on the App Store.<br>
@@ -88,7 +86,7 @@ I removed it from Google Play for some reasons. It is still on the App Store.<br
 <br clear="left">
 
 <p>
-<img src="assets/logos/smokeinsight.svg" width="56" height="56" align="left" alt="SmokeInsight logo">
+<img src="assets/logos/smokeinsight.svg" width="56" height="112" align="left" alt="SmokeInsight logo">
 <b>SmokeInsight</b><br>
 A mobile app that helps you smoke less and stop.<br>
 You log each cigarette with one tap. The app shows your habits and helps you wait longer.<br>
@@ -97,7 +95,7 @@ You log each cigarette with one tap. The app shows your habits and helps you wai
 <br clear="left">
 
 <p>
-<img src="assets/logos/tbh-viewer.svg" width="56" height="56" align="left" alt="TBH Viewer logo">
+<img src="assets/logos/tbh-viewer.svg" width="56" height="112" align="left" alt="TBH Viewer logo">
 <b>TBH Viewer</b><br>
 A Windows app for Task Bar Hero players.<br>
 It reads your local save file and shows your heroes, equipment and items in one window.<br>
@@ -106,42 +104,42 @@ It reads your local save file and shows your heroes, equipment and items in one 
 <br clear="left">
 
 <p>
-<img src="assets/logos/gizli.svg" width="56" height="56" align="left" alt="Gizli: private project">
+<img src="assets/logos/gizli.svg" width="56" height="112" align="left" alt="Gizli: private project">
 <b>Media library platform</b> · <i>private</i><br>
 A bot and a web app for a personal media library.
 </p>
 <br clear="left">
 
 <p>
-<img src="assets/logos/gizli.svg" width="56" height="56" align="left" alt="Gizli: private project">
+<img src="assets/logos/gizli.svg" width="56" height="112" align="left" alt="Gizli: private project">
 <b>TV and mobile app</b> · <i>private</i><br>
 A media app for phones and TV devices.
 </p>
 <br clear="left">
 
 <p>
-<img src="assets/logos/gizli.svg" width="56" height="56" align="left" alt="Gizli: private project">
+<img src="assets/logos/gizli.svg" width="56" height="112" align="left" alt="Gizli: private project">
 <b>Family safety app</b> · <i>private</i> · <i>in development</i><br>
 A mobile app that shows the locations of your family on a map.
 </p>
 <br clear="left">
 
 <p>
-<img src="assets/logos/gizli.svg" width="56" height="56" align="left" alt="Gizli: private project">
+<img src="assets/logos/gizli.svg" width="56" height="112" align="left" alt="Gizli: private project">
 <b>Online store</b> · <i>private</i> · <i>in development</i><br>
 An online store with an admin panel.
 </p>
 <br clear="left">
 
 <p>
-<img src="assets/logos/gizli.svg" width="56" height="56" align="left" alt="Gizli: private project">
+<img src="assets/logos/gizli.svg" width="56" height="112" align="left" alt="Gizli: private project">
 <b>Healthcare monitoring</b> · <i>private</i><br>
 A central screen that shows data from many patient monitors.
 </p>
 <br clear="left">
 
 <p>
-<img src="assets/logos/gizli.svg" width="56" height="56" align="left" alt="Gizli: private project">
+<img src="assets/logos/gizli.svg" width="56" height="112" align="left" alt="Gizli: private project">
 <b>Healthcare demo</b> · <i>private</i> · <i>demo</i><br>
 A demo panel for a hospital bed with sensors.
 </p>
