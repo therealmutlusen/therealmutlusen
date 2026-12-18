@@ -27,4 +27,83 @@ I also use React Native, Expo, ASP.NET Core, EF Core and SQL Server.
 <!-- /SECTION:stack -->
 
 <!-- SECTION:projects -->
+## Projects
+
+Most of my repositories are private. For private projects, this list shows only a general summary.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>UniSS</b> · <i>live</i><br>
+A browser extension for screenshots.
+You capture a page or an area, mark it and download it.
+Your screenshots stay in your browser.<br>
+<a href="https://chromewebstore.google.com/detail/uniss/fdgaihefghcccapchpkfamphcgopoebn">Chrome</a> · <a href="https://addons.mozilla.org/firefox/addon/uniss/">Firefox</a>
+</td>
+<td width="50%" valign="top">
+<b>Yönetim Kampüs</b> · <i>live</i><br>
+A web platform with a course catalog, learning tools and a shopping cart.<br>
+<a href="https://yonetimkampus.com">yonetimkampus.com</a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<b>SmokeInsight</b><br>
+A mobile app that helps you smoke less and stop.
+You log each cigarette with one tap.
+The app shows your habits and helps you wait longer.<br>
+<a href="https://therealmutlusen.github.io/smokeinsight-site/">Support and privacy</a>
+</td>
+<td valign="top">
+<b>MythoScan</b><br>
+A document scanner for your phone.
+You photograph pages, edit them and save them as a PDF.<br>
+<a href="https://therealmutlusen.github.io/mythoscan-legal/">Privacy policy</a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<b>TBH Viewer</b><br>
+A Windows app for Task Bar Hero players.
+It reads your local save file.
+It shows your heroes, equipment and items in one window.<br>
+<a href="https://github.com/therealmutlusen/tbh-viewer-releases">Downloads</a>
+</td>
+<td valign="top">
+<b>🔒 Private · Media library platform</b><br>
+A bot and a web app for a personal media library.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<b>🔒 Private · TV and mobile app</b><br>
+A media app for phones and TV devices.
+</td>
+<td valign="top">
+<b>🔒 Private · Family safety app</b> · <i>in development</i><br>
+A mobile app that shows the locations of your family on a map.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<b>🔒 Private · Online store</b> · <i>in development</i><br>
+An online store with an admin panel.
+</td>
+<td valign="top">
+<b>🔒 Private · Healthcare monitoring</b><br>
+A central screen that shows data from many patient monitors.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<b>🔒 Private · Healthcare demo</b> · <i>demo</i><br>
+A demo panel for a hospital bed with sensors.
+</td>
+<td valign="top">
+<b>🔒 Private · Personal library app</b><br>
+An app for your books and virtual shelves.
+I only helped on this project. The owner is <a href="https://github.com/ayarenk">ayarenk</a>.
+</td>
+</tr>
+</table>
 <!-- /SECTION:projects -->
