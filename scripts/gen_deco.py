@@ -2,28 +2,38 @@ import sys, pathlib
 
 out = pathlib.Path(sys.argv[1])
 
+def pulse(cls, a, b):
+    # Ping-pong inside the visible line (a -> b -> a). x is animated (not transform),
+    # so the user-space gradient stays fixed and the glow takes the line's colour.
+    sp = ".65 0 .35 1"
+    anim = f'<animate attributeName="x" values="{a};{b};{a}" dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="{sp};{sp}"/>'
+    return (f'<rect class="{cls}" x="{a}" y="1" width="200" height="10" rx="5" fill="url(#g)" mask="url(#soft)" filter="url(#glow)">{anim}</rect>'
+            f'<rect class="{cls}" x="{a}" y="5" width="200" height="2" rx="1" fill="#ffffff" mask="url(#soft)">{anim}</rect>')
+
 DIVIDER = """<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="12" viewBox="0 0 1200 12" role="img" aria-label="Section divider">
   <defs>
-    <linearGradient id="g" x1="0" x2="1">
-      <stop offset="0" stop-color="#ff2e7e" stop-opacity="0"/>
-      <stop offset=".2" stop-color="#ff2e7e" stop-opacity=".55"/>
-      <stop offset=".5" stop-color="#7a5cff" stop-opacity=".55"/>
-      <stop offset=".8" stop-color="#19d3ff" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#19d3ff" stop-opacity="0"/>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="1200">
+      <stop offset="0" stop-color="#ff2e7e"/>
+      <stop offset=".5" stop-color="#7a5cff"/>
+      <stop offset="1" stop-color="#19d3ff"/>
     </linearGradient>
-    <radialGradient id="p">
-      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
-      <stop offset=".35" stop-color="#ff2e7e" stop-opacity=".8"/>
-      <stop offset="1" stop-color="#ff2e7e" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="ends" x1="0" x2="1">
+      <stop offset="0" stop-color="#000"/><stop offset=".03" stop-color="#fff"/><stop offset=".97" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="line" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="12"><rect width="1200" height="12" fill="url(#ends)"/></mask>
+    <linearGradient id="taper" x1="0" x2="1">
+      <stop offset="0" stop-color="#000"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="soft" maskContentUnits="objectBoundingBox"><rect width="1" height="1" fill="url(#taper)"/></mask>
+    <filter id="glow" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="2.2"/></filter>
     <style>
-      .pulse { animation: run 4.5s cubic-bezier(.65,0,.35,1) infinite; }
-      @keyframes run { from { transform: translateX(-80px); } to { transform: translateX(1280px); } }
-      @media (prefers-reduced-motion: reduce) { .pulse { display: none; } }
+      @media (prefers-reduced-motion: reduce) { .p { display: none; } }
     </style>
   </defs>
-  <rect y="5" width="1200" height="2" rx="1" fill="url(#g)"/>
-  <ellipse class="pulse" cx="0" cy="6" rx="60" ry="6" fill="url(#p)"/>
+  <g mask="url(#line)">
+    <rect y="5.25" width="1200" height="1.5" rx=".75" fill="url(#g)" opacity=".75"/>
+    """ + pulse("p", 20, 980) + "\n    " + pulse("p", 980, 20) + """
+  </g>
 </svg>
 """
 
