@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112" role="img" aria-label="TBH Viewer logo">
+  <defs><clipPath id="c"><rect width="112" height="112" rx="26"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="112" height="112" fill="#0f1218"/>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiPjx0aXRsZT5UQkggVmlld2VyIHV5Z3VsYW1hIHNpbWdlc2k8L3RpdGxlPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjEyIiBmaWxsPSIjMGYxMjE4Ij48L3JlY3Q+PHBvbHlnb24gZmlsbD0iI2U4YjU0YSIgcG9pbnRzPSIyOCw4IDM2LDggMzYsMTIgNDAsMTIgNDAsMTYgNDQsMTYgNDQsMjAgNDgsMjAgNDgsMjQgNTIsMjQgNTIsMjggNTYsMjggNTYsMzAgOCwzMCA4LDI4IDEyLDI4IDEyLDI0IDE2LDI0IDE2LDIwIDIwLDIwIDIwLDE2IDI0LDE2IDI0LDEyIDI4LDEyIDI4LDgiPjwvcG9seWdvbj48cG9seWdvbiBmaWxsPSIjZThiNTRhIiBwb2ludHM9IjI4LDU2IDM2LDU2IDM2LDUyIDQwLDUyIDQwLDQ4IDQ0LDQ4IDQ0LDQ0IDQ4LDQ0IDQ4LDQwIDUyLDQwIDUyLDM2IDU2LDM2IDU2LDM0IDgsMzQgOCwzNiAxMiwzNiAxMiw0MCAxNiw0MCAxNiw0NCAyMCw0NCAyMCw0OCAyNCw0OCAyNCw1MiAyOCw1MiAyOCw1NiI+PC9wb2x5Z29uPjxyZWN0IHg9IjI2IiB5PSIzMCIgd2lkdGg9IjEyIiBoZWlnaHQ9IjQiIGZpbGw9IiMzZmMxYjUiPjwvcmVjdD48L3N2Zz4=" x="0" y="0" width="112" height="112"/>
+  </g>
+  <rect x=".75" y=".75" width="110.5" height="110.5" rx="25.5" fill="none" stroke="#8aa3ae" stroke-opacity=".35" stroke-width="1.5"/>
+</svg>

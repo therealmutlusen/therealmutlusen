@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112" role="img" aria-label="Yönetim Kampüs">
+  <defs><linearGradient id="edge" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ff2e7e"/><stop offset=".5" stop-color="#7a5cff"/><stop offset="1" stop-color="#19d3ff"/>
+    </linearGradient></defs>
+  <rect width="112" height="112" rx="26" fill="#0b1a24"/>
+  <rect x="1" y="1" width="110" height="110" rx="25" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <text x="56" y="69" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="url(#edge)">YK</text>
+</svg>
