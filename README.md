@@ -1,6 +1,9 @@
 <!-- SECTION:header -->
-<h1 align="center">Mutlu Şen</h1>
-<p align="center"><b>Full-stack developer</b> · .NET · React · React Native</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Mutlu Şen. Full-stack developer. .NET, React, React Native.">
+</picture>
 <!-- /SECTION:header -->
 
 ## About me
