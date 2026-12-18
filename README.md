@@ -14,6 +14,19 @@ I write the backend with .NET and the frontend with React and React Native.
 
 > 🇹🇷 Merhaba! İstanbul'da full-stack geliştiriciyim. Web, mobil ve TV uygulamaları geliştiriyorum.
 
+<!-- SECTION:experience -->
+## Experience
+
+| When | Role |
+| --- | --- |
+| May 2025 – now | **Full-Stack Developer**, Resolution7 · Istanbul<br>I work on five client platforms in healthcare, legal tech, quality management and IoT. |
+| Jan 2024 – May 2025 | **Frontend Developer**, Entropol Arge · Istanbul<br>I built a quality management system with React and TypeScript. I released two React Native apps. |
+
+## Education
+
+**B.Sc. in Computer Engineering** (English), Istanbul Aydın University · 2019 – 2023
+<!-- /SECTION:experience -->
+
 <!-- SECTION:stack -->
 ## Tech stack
 
