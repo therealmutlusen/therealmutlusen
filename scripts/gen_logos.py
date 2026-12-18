@@ -96,6 +96,8 @@ tile("tbh-viewer", "TBH Viewer logo", svg_uri("tbh.svg"), "#0f1218", 0)
 # Tall canvas: the tile sits at the top, the rest is transparent. In the README the
 # image floats left at 56x112, so up to four text lines stay beside the logo.
 for f in out.glob("*.svg"):
+    if f.name == "gizli.svg":  # private rows have two lines, so this badge stays square
+        continue
     t = f.read_text(encoding="utf-8")
     f.write_text(t.replace('width="112" height="112" viewBox="0 0 112 112"', 'width="112" height="224" viewBox="0 0 112 224"', 1), encoding="utf-8")
 print("ok")

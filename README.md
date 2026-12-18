@@ -104,42 +104,42 @@ It reads your local save file and shows your heroes, equipment and items in one 
 <br clear="left">
 
 <p>
-<img src="assets/logos/gizli.svg" width="56" height="112" align="left" alt="Gizli: private project">
+<img src="assets/logos/gizli.svg" width="56" height="56" align="left" alt="Gizli: private project">
 <b>Media library platform</b> · <i>private</i><br>
 A bot and a web app for a personal media library.
 </p>
 <br clear="left">
 
 <p>
-<img src="assets/logos/gizli.svg" width="56" height="112" align="left" alt="Gizli: private project">
+<img src="assets/logos/gizli.svg" width="56" height="56" align="left" alt="Gizli: private project">
 <b>TV and mobile app</b> · <i>private</i><br>
 A media app for phones and TV devices.
 </p>
 <br clear="left">
 
 <p>
-<img src="assets/logos/gizli.svg" width="56" height="112" align="left" alt="Gizli: private project">
+<img src="assets/logos/gizli.svg" width="56" height="56" align="left" alt="Gizli: private project">
 <b>Family safety app</b> · <i>private</i> · <i>in development</i><br>
 A mobile app that shows the locations of your family on a map.
 </p>
 <br clear="left">
 
 <p>
-<img src="assets/logos/gizli.svg" width="56" height="112" align="left" alt="Gizli: private project">
+<img src="assets/logos/gizli.svg" width="56" height="56" align="left" alt="Gizli: private project">
 <b>Online store</b> · <i>private</i> · <i>in development</i><br>
 An online store with an admin panel.
 </p>
 <br clear="left">
 
 <p>
-<img src="assets/logos/gizli.svg" width="56" height="112" align="left" alt="Gizli: private project">
+<img src="assets/logos/gizli.svg" width="56" height="56" align="left" alt="Gizli: private project">
 <b>Healthcare monitoring</b> · <i>private</i><br>
 A central screen that shows data from many patient monitors.
 </p>
 <br clear="left">
 
 <p>
-<img src="assets/logos/gizli.svg" width="56" height="112" align="left" alt="Gizli: private project">
+<img src="assets/logos/gizli.svg" width="56" height="56" align="left" alt="Gizli: private project">
 <b>Healthcare demo</b> · <i>private</i> · <i>demo</i><br>
 A demo panel for a hospital bed with sensors.
 </p>
